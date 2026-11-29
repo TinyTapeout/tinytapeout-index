@@ -90,6 +90,22 @@ def normalize_pin_name(macro: str, name: str):
     return name
 
 
+def microtile_group_info(macro: str):
+    """The tools generate a micro tile group's info.yaml at build time, so it is not in
+    the shuttle repo."""
+    number = macro.rsplit("_", 1)[-1]
+    pinout = {f"ui[{i}]": f"micro tile ui_in[{i}]" for i in range(8)}
+    pinout.update({f"uo[{i}]": f"micro tile uo_out[{i}]" for i in range(8)})
+    pinout.update({f"uio[{i}]": f"select[{i}]" if i < 2 else "" for i in range(8)})
+    project_info = {
+        "title": f"Micro tile group {number}",
+        "author": "Tiny Tapeout",
+        "description": "Four micro tile projects in a single Tiny Tapeout tile",
+        "clock_hz": 0,
+    }
+    return project_info, pinout
+
+
 def convert_legacy_pinout(macro: str, is_mux: bool, project_info):
     pinout = {}
     inputs = project_info.get("inputs", [])
@@ -153,6 +169,9 @@ if args.shuttle_id not in NO_DANGER_LEVEL_SHUTTLES:
 else:
     danger_level_info = {}
 
+# TTIHP25a lists its groups in groups.json and the subtiles of each in its subprojects.json.
+# Micro tile groups and their micro tiles are "group" and "subtile" entries of
+# shuttle_index.json instead.
 groups_urls = f"https://raw.githubusercontent.com/{owner}/{repo}/{branch}/{projects_dir}/groups.json"
 try:
     with urllib.request.urlopen(groups_urls) as f:
@@ -180,16 +199,20 @@ for address, project_entry in project_index:
         continue
     macro_addresses[macro] = address
     logging.info(f"Updating {macro} at {address}...")
-    yaml_url = f"https://raw.githubusercontent.com/{owner}/{repo}/{branch}/{projects_dir}/{macro}/info.yaml"
-    with urllib.request.urlopen(yaml_url) as f:
-        project_yaml = yaml.safe_load(f)
-    version = project_yaml.get("yaml_version", 1)
-    project_info = (
-        project_yaml["documentation"]
-        if "documentation" in project_yaml and version < 6
-        else project_yaml["project"]
-    )
-    pinout = project_yaml.get("pinout", None)
+    entry_type = project_entry.get("type")
+    if entry_type == "group":
+        project_info, pinout = microtile_group_info(macro)
+    else:
+        yaml_url = f"https://raw.githubusercontent.com/{owner}/{repo}/{branch}/{projects_dir}/{macro}/info.yaml"
+        with urllib.request.urlopen(yaml_url) as f:
+            project_yaml = yaml.safe_load(f)
+        version = project_yaml.get("yaml_version", 1)
+        project_info = (
+            project_yaml["documentation"]
+            if "documentation" in project_yaml and version < 6
+            else project_yaml["project"]
+        )
+        pinout = project_yaml.get("pinout", None)
     valid_pinout_keys = VALID_PINOUT_KEYS
     if not pinout:
         is_mux = args.shuttle_id not in SCANCHAIN_SHUTTLES
@@ -223,8 +246,12 @@ for address, project_entry in project_index:
         "commit": project_entry.get("commit", ""),
         "pinout": pinout,
     }
-    if macro in groups:
+    if macro in groups or entry_type == "group":
         project_data["type"] = "group"
+    if entry_type == "subtile":
+        project_data["type"] = "subtile"
+        for key in ("subtile_addr", "subtile_addr_bits", "subtile_group"):
+            project_data[key] = project_entry[key]
 
     if macro in danger_level_info:
         project_danger_level = danger_level_info[macro]
