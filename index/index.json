@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-15T19:53:08.295Z",
+  "updated": "2026-12-01T09:21:38.583Z",
   "shuttles": [
     {
       "id": "tt02",
@@ -354,6 +354,18 @@
       "board": "breakout-ihp",
       "tiles": 240,
       "projects": 123
+    },
+    {
+      "id": "ttsky26e",
+      "name": "Tiny Tapeout SKY 26e",
+      "repo": "https://github.com/TinyTapeout/tinytapeout-sky-26e",
+      "gds_url": null,
+      "rom_data": "shuttle=ttsky26e\nrepo=TinyTapeout/tinytapeout-sky-26e\ncommit=51d1d025\n",
+      "project_gds_url_template": "https://raw.githubusercontent.com/TinyTapeout/tinytapeout-sky-26e/main/projects/{macro}/{macro}.oas",
+      "pdk": "sky130A",
+      "board": "breakout-sky",
+      "tiles": 512,
+      "projects": 211
     }
   ]
 }
