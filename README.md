@@ -32,6 +32,7 @@ This repo contains the index of all the Tiny Tapeouts shuttles since TT02. The m
 | Tiny Tapeout GF 0.3  | [index/ttgf0p3.json](index/ttgf0p3.json)   |
 | Tiny Tapeout SKY 26c | [index/ttsky26c.json](index/ttsky26c.json) |
 | Tiny Tapeout IHP 26b | [indßex/ttihp26b.json](index/ttihp26b.json) |
+| Tiny Tapeout SKY 26d | [index/ttsky26d.json](index/ttsky26d.json) |
 | Tiny Tapeout SKY 26e | [index/ttsky26e.json](index/ttsky26e.json) |
 
 You can also find the [JSON schema](schemas/shuttle.schema.json) for the shuttle index files.
