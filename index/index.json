@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T10:47:15.247Z",
+  "updated": "2026-12-02T16:37:44.196Z",
   "shuttles": [
     {
       "id": "tt02",
@@ -359,7 +359,7 @@
       "id": "ttsky26d",
       "name": "Tiny Tapeout SKY 26d",
       "repo": "https://github.com/TinyTapeout/tinytapeout-sky-26d",
-      "gds_url": null,
+      "gds_url": "https://github.com/TinyTapeout/tinytapeout-sky-26d/releases/download/tapeout-ci2612/caravel_26129506.oas",
       "rom_data": "shuttle=ttsky26d\nrepo=TinyTapeout/tinytapeout-sky-26d\ncommit=7fc57f7a\n",
       "project_gds_url_template": "https://raw.githubusercontent.com/TinyTapeout/tinytapeout-sky-26d/main/projects/{macro}/{macro}.oas",
       "pdk": "sky130A",
@@ -371,7 +371,7 @@
       "id": "ttsky26e",
       "name": "Tiny Tapeout SKY 26e",
       "repo": "https://github.com/TinyTapeout/tinytapeout-sky-26e",
-      "gds_url": null,
+      "gds_url": "https://github.com/TinyTapeout/tinytapeout-sky-26e/releases/download/tapeout-ci2612/caravel_26127c29.oas",
       "rom_data": "shuttle=ttsky26e\nrepo=TinyTapeout/tinytapeout-sky-26e\ncommit=51d1d025\n",
       "project_gds_url_template": "https://raw.githubusercontent.com/TinyTapeout/tinytapeout-sky-26e/main/projects/{macro}/{macro}.oas",
       "pdk": "sky130A",
