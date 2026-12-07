@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T16:37:44.196Z",
+  "updated": "2026-12-07T21:26:29.648Z",
   "shuttles": [
     {
       "id": "tt02",
@@ -378,6 +378,42 @@
       "board": "breakout-sky",
       "tiles": 512,
       "projects": 211
+    },
+    {
+      "id": "ttboat26",
+      "name": "Tiny Tapeout BOAT 26",
+      "repo": "https://github.com/TinyTapeout/tinytapeout-boat-26",
+      "gds_url": "https://github.com/TinyTapeout/tinytapeout-boat-26/releases/download/tapeout-ws2612/tt_gf_wrapper.oas",
+      "rom_data": "shuttle=ttboat26\nrepo=TinyTapeout/tinytapeout-boat-26\ncommit=caabac84\n",
+      "project_gds_url_template": "https://raw.githubusercontent.com/TinyTapeout/tinytapeout-boat-26/main/projects/{macro}/{macro}.oas",
+      "pdk": "gf180mcuD",
+      "board": "breakout-gf",
+      "tiles": 159,
+      "projects": 39
+    },
+    {
+      "id": "ttgf26c",
+      "name": "Tiny Tapeout GF 26c",
+      "repo": "https://github.com/TinyTapeout/tinytapeout-gf-26c",
+      "gds_url": "https://github.com/TinyTapeout/tinytapeout-gf-26c/releases/download/tapeout-ws2612/tt_gf_wrapper.oas",
+      "rom_data": "shuttle=ttgf26c\nrepo=TinyTapeout/tinytapeout-gf-26c\ncommit=47f594a4\n",
+      "project_gds_url_template": "https://raw.githubusercontent.com/TinyTapeout/tinytapeout-gf-26c/main/projects/{macro}/{macro}.oas",
+      "pdk": "gf180mcuD",
+      "board": "breakout-gf",
+      "tiles": 159,
+      "projects": 76
+    },
+    {
+      "id": "ttgf26d",
+      "name": "Tiny Tapeout GF 26d",
+      "repo": "https://github.com/TinyTapeout/tinytapeout-gf-26d",
+      "gds_url": "https://github.com/TinyTapeout/tinytapeout-gf-26d/releases/download/tapeout-ws2612/tt_gf_wrapper.oas",
+      "rom_data": "shuttle=ttgf26d\nrepo=TinyTapeout/tinytapeout-gf-26d\ncommit=2d47593c\n",
+      "project_gds_url_template": "https://raw.githubusercontent.com/TinyTapeout/tinytapeout-gf-26d/main/projects/{macro}/{macro}.oas",
+      "pdk": "gf180mcuD",
+      "board": "breakout-gf",
+      "tiles": 160,
+      "projects": 156
     }
   ]
 }
