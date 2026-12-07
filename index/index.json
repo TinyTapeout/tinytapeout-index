@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T21:26:29.648Z",
+  "updated": "2026-12-07T21:43:21.519Z",
   "shuttles": [
     {
       "id": "tt02",
@@ -414,6 +414,30 @@
       "board": "breakout-gf",
       "tiles": 160,
       "projects": 156
+    },
+    {
+      "id": "ttgf26e",
+      "name": "Tiny Tapeout GF 26e",
+      "repo": "https://github.com/TinyTapeout/tinytapeout-gf-26e",
+      "gds_url": "https://github.com/TinyTapeout/tinytapeout-gf-26e/releases/download/tapeout-ws2612/tt_gf_wrapper.oas",
+      "rom_data": "shuttle=ttgf26e\nrepo=TinyTapeout/tinytapeout-gf-26e\ncommit=7fc2b2c5\n",
+      "project_gds_url_template": "https://raw.githubusercontent.com/TinyTapeout/tinytapeout-gf-26e/main/projects/{macro}/{macro}.oas",
+      "pdk": "gf180mcuD",
+      "board": "breakout-gf",
+      "tiles": 160,
+      "projects": 140
+    },
+    {
+      "id": "ttgf26f",
+      "name": "Tiny Tapeout GF 26f",
+      "repo": "https://github.com/TinyTapeout/tinytapeout-gf-26f",
+      "gds_url": "https://github.com/TinyTapeout/tinytapeout-gf-26f/releases/download/tapeout-ws2612/tt_gf_wrapper.oas",
+      "rom_data": "shuttle=ttgf26f\nrepo=TinyTapeout/tinytapeout-gf-26f\ncommit=bb828d47\n",
+      "project_gds_url_template": "https://raw.githubusercontent.com/TinyTapeout/tinytapeout-gf-26f/main/projects/{macro}/{macro}.oas",
+      "pdk": "gf180mcuD",
+      "board": "breakout-gf",
+      "tiles": 160,
+      "projects": 174
     }
   ]
 }

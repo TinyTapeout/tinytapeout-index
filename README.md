@@ -37,6 +37,8 @@ This repo contains the index of all the Tiny Tapeouts shuttles since TT02. The m
 | Tiny Tapeout BOAT 26 | [index/ttboat26.json](index/ttboat26.json) |
 | Tiny Tapeout GF 26c  | [index/ttgf26c.json](index/ttgf26c.json)   |
 | Tiny Tapeout GF 26d  | [index/ttgf26d.json](index/ttgf26d.json)   |
+| Tiny Tapeout GF 26e  | [index/ttgf26e.json](index/ttgf26e.json)   |
+| Tiny Tapeout GF 26f  | [index/ttgf26f.json](index/ttgf26f.json)   |
 
 You can also find the [JSON schema](schemas/shuttle.schema.json) for the shuttle index files.
 
