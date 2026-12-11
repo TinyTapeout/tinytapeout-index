@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T06:39:09.273Z",
+  "updated": "2026-12-11T16:48:49.167Z",
   "shuttles": [
     {
       "id": "tt02",
@@ -383,8 +383,8 @@
       "id": "ttboat26",
       "name": "Tiny Tapeout BOAT 26",
       "repo": "https://github.com/TinyTapeout/tinytapeout-boat-26",
-      "gds_url": "https://github.com/TinyTapeout/tinytapeout-boat-26/releases/download/tapeout-ws2612/tt_gf_wrapper.oas.tt_gf_wrapper.precheck.20261207_211059.output.oas",
-      "rom_data": "shuttle=ttboat26\nrepo=TinyTapeout/tinytapeout-boat-26\ncommit=caabac84\n",
+      "gds_url": "https://github.com/TinyTapeout/tinytapeout-boat-26/releases/download/tapeout-ws2612/tt_gf_wrapper.oas.tt_gf_wrapper.precheck.20261211_140331.output.oas",
+      "rom_data": "shuttle=ttboat26\nrepo=TinyTapeout/tinytapeout-boat-26\ncommit=9b018340\n",
       "project_gds_url_template": "https://raw.githubusercontent.com/TinyTapeout/tinytapeout-boat-26/main/projects/{macro}/{macro}.oas",
       "pdk": "gf180mcuD",
       "board": "breakout-gf",

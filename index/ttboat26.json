@@ -3,8 +3,8 @@
   "id": "ttboat26",
   "name": "Tiny Tapeout BOAT 26",
   "repo": "https://github.com/TinyTapeout/tinytapeout-boat-26",
-  "commit": "caabac84c47eec2daa6d3e9cab549a378c3c7ce3",
-  "updated": "2026-12-07T21:30:08Z",
+  "commit": "9b018340acb40b6b9d16e1d8fb37f0ffee4e7770",
+  "updated": "2026-12-11T16:48:59Z",
   "projects": [
     {
       "macro": "tt_um_2048_vga_game",
